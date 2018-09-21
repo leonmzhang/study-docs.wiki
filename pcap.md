@@ -5,6 +5,7 @@
 
 示例代码：
 //获取网络接口
+
     pcap_if_t *a, *p;
     pcap_findalldevs(&a, NULL);
     p = a;
@@ -14,6 +15,7 @@
     }
     pcap_freealldevs(a);
 
+代码分析
 
     /*
      * Item in a list of interfaces.
