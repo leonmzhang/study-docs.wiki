@@ -1,1 +1,27 @@
-期望
+'pcap_lookupdev' is deprecated: use 'pcap_findalldevs' and use the first device
+
+    PCAP_API int	pcap_findalldevs(pcap_if_t **, char *);
+    PCAP_API void	pcap_freealldevs(pcap_if_t *);
+
+示例代码：
+//获取网络接口
+    pcap_if_t *a, *p;
+    pcap_findalldevs(&a, NULL);
+    p = a;
+    while (p != NULL) {
+        std::cout << p->name << std::endl;
+        p = p->next;
+    }
+    pcap_freealldevs(a);
+
+
+    /*
+     * Item in a list of interfaces.
+     */
+    struct pcap_if {
+        struct pcap_if *next;
+        char *name;	/* name to hand to "pcap_open_live()" */
+ 	char *description;	/* textual description of interface, or NULL */
+ 	struct pcap_addr *addresses;
+ 	bpf_u_int32 flags;	/* PCAP_IF_ interface flags */
+    };
