@@ -53,3 +53,7 @@ pcap_if_t类型分析： "typedef pcap_if pcap_if_t;"
      * On Windows, the string is constructed at run time.
      */
     PCAP_API const char *pcap_lib_version(void);
+
+其在MacOS上的运行结果为：
+
+    #> libpcap version 1.9.0-PRE-GIT
