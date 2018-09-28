@@ -5,7 +5,7 @@
 
 示例代码：
 //获取网络接口
-
+    /* #include <pcap.h> */
     pcap_if_t *a, *p;
     pcap_findalldevs(&a, NULL);
     p = a;
