@@ -28,3 +28,10 @@ pcap_if_t类型分析： "typedef pcap_if pcap_if_t;"
         struct pcap_addr *addresses;
         bpf_u_int32 flags;	/* PCAP_IF_ interface flags */
     };
+
+
+***
+
+其他常用方法
+
+    PCAP_API const char *pcap_lib_version(void);
