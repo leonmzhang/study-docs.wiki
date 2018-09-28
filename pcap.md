@@ -32,7 +32,8 @@ pcap_if_t类型分析： "typedef pcap_if pcap_if_t;"
 
 ***
 
-其他常用方法
+# 其他常用方法
+## pcap_lib_version
 
     /*
      * We return a pointer to the version string, rather than exporting the
