@@ -16,6 +16,7 @@
     pcap_freealldevs(a);
 
 代码分析
+pcap_if_t类型分析： "typedef pcap_if pcap_if_t;"
 
     /*
      * Item in a list of interfaces.
