@@ -58,3 +58,9 @@ pcap_if_t类型分析： "typedef pcap_if pcap_if_t;"
 其在MacOS上的运行结果为：
 
     #> libpcap version 1.9.0-PRE-GIT
+
+# 常用类型
+## pcap_t
+
+    /* pcap结构体的定义在pcap-int.h文件中, 有144行 */
+    typedef struct pcap pcap_t;
