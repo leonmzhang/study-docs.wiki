@@ -3,8 +3,8 @@
     PCAP_API int	pcap_findalldevs(pcap_if_t **, char *);
     PCAP_API void	pcap_freealldevs(pcap_if_t *);
 
-示例代码：
-//获取网络接口
+示例代码：//获取网络接口
+    
     /* #include <pcap.h> */
     pcap_if_t *a, *p;
     pcap_findalldevs(&a, NULL);
