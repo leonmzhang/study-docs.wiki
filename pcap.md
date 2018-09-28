@@ -46,6 +46,9 @@ pcap_if_t类型分析： "typedef pcap_if pcap_if_t;"
      * the string being the one from the version of the library with which the
      * program was linked, or even weirder things, such as the string being the
      * one from the library but being truncated).
+     * 在某些UNIXes系统中, 如果从共享库中导入数据到程序中, 数据会被绑定到程序的二进制文件中,
+     * 如果程序连接时的字符串和运行时的字符串不一致, 会发生很多无法描述的事情(警告, 该字符串
+     * 为程序连接时库的版本, 或者更加其他的事情, 例如该字符串为库中的字符串但被截断) 
      *
      * On Windows, the string is constructed at run time.
      */
